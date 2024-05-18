@@ -32,6 +32,9 @@ Welcome to the Individual-report-Rajeev wiki!
 Report with Images Link:
 https://docs.google.com/document/d/1ocz-g8nDlYqRK3Yt443lIKBJetcuPfZRRB3udU3aI8k/edit?usp=sharing
 
+Group Report Link:
+https://github.com/Jabaay/Pinball-Game/wiki/Final-Project-Report-%E2%80%90-Rajeev,-Liam,-Vince-and-Jiabei
+
 Individual Report: Motion Sensor, Vibration Sensor, and LCD Integration
 
 Introduction
